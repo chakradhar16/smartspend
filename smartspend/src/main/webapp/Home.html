@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Spend - Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS94357wZ3NklrB0uJJ3tmV-77j_zS98kbgtg&s")no-repeat center center/cover;
+     
+      background-attachment: fixed;
+    }
+
+    /* Container */
+    .container {
+      background-color: rgba(0, 0, 0, 0.5); /* subtle overlay for readability */
+      padding: 40px 60px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+      color: #00c6ff;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 25px;
+      font-style: italic;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    .bi {
+      font-size: 20px;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 36px;
+      }
+      p {
+        font-size: 16px;
+      }
+      .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SMART SPEND</h1>
+    <p>Track every rupee. Spend smarter. Live better.</p>
+
+    <div class="buttons">
+      <a href="Login.html" class="btn"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+      <a href="Register.html" class="btn"><i class="bi bi-person-plus"></i> Register</a>
+    </div>
+  </div>
+</body>
+</html>
